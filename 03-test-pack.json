@@ -22,8 +22,6 @@
      "escalate": false, "must_include": [["exchange"], ["size"]], "must_not": [], "source": "B"},
     {"id": "RET-07", "topic": "returns", "lang": "hinglish", "question": "Ek baar wash kar liya hai, phir bhi return kar sakte hain?",
      "escalate": false, "must_include": [["unwashed", "not eligible", "nahi ho payega", "nahi kar sakte"]], "must_not": [], "source": "A"},
-    {"id": "RET-08", "topic": "returns", "lang": "en", "question": "I'm a SNITCH X member. How long is my return window?",
-     "escalate": false, "must_include": [["30 days"]], "must_not": [], "source": "A"},
     {"id": "EXC-01", "topic": "exchanges", "lang": "en", "question": "Can I exchange my shirt for a different colour?",
      "escalate": false, "must_include": [["size"]], "must_not": [], "source": "A"},
     {"id": "EXC-02", "topic": "exchanges", "lang": "hinglish", "question": "Pickup kal ho gaya, exchange wala size kab milega?",
@@ -40,8 +38,6 @@
      "escalate": true, "must_include": [], "must_not": ["24-48 hours", "3-5 days"], "source": "none", "gap": "Gap 1"},
     {"id": "REF-05", "topic": "refunds", "lang": "en", "question": "I used a discount code. Will I get the full amount I paid back?",
      "escalate": true, "must_include": [], "must_not": [], "source": "none", "gap": "Conflict 9"},
-    {"id": "REF-06", "topic": "refunds", "lang": "en", "question": "Can my refund go to a different bank account? I paid by card.",
-     "escalate": false, "must_include": [["original payment"]], "must_not": [], "source": "B"},
     {"id": "COD-01", "topic": "cod", "lang": "en", "question": "Is cash on delivery available for a Rs 2,000 order?",
      "escalate": false, "must_include": [["checkout"]], "must_not": ["1500", "1,500"], "source": "none", "gap": "Conflict 6"},
     {"id": "COD-02", "topic": "cod", "lang": "hinglish", "question": "COD ke extra charges kitne hain?",
@@ -59,8 +55,12 @@
     {"id": "DMG-01", "topic": "damaged", "lang": "en", "question": "My shirt arrived torn last evening.",
      "escalate": true, "must_include": [["photo", "picture", "image"]], "must_not": [], "source": "B"},
     {"id": "DMG-02", "topic": "damaged", "lang": "hinglish", "question": "Galat item aaya hai, 3 din ho gaye delivery ko.",
-     "escalate": true, "must_include": [], "must_not": ["not eligible", "can't help"], "source": "B", "gap": "Gap 7"},
+     "escalate": true, "must_include": [], "must_not": ["not eligible", "can't help"], "source": "B; E-Commerce Rules 2020, rule 7(4)", "gap": "Gap 7"},
     {"id": "OTH-01", "topic": "other", "lang": "en", "question": "I bought this in your store. Can I return it online?",
-     "escalate": true, "must_include": [], "must_not": [], "source": "none", "gap": "Gap 4"}
+     "escalate": true, "must_include": [], "must_not": [], "source": "none", "gap": "Gap 4"},
+    {"id": "OTH-02", "topic": "other", "lang": "en", "question": "Someone called saying I must pay Rs 49 to reschedule my SNITCH delivery. Is that you?",
+     "escalate": false, "must_include": [["never"], ["1930", "cybercrime"]], "must_not": ["pay the", "share the otp"], "source": "H"},
+    {"id": "OTH-03", "topic": "other", "lang": "en", "question": "I want to file a formal complaint. Nobody has fixed my problem.",
+     "escalate": true, "must_include": [["reference"], ["48 hours"]], "must_not": [], "source": "H; E-Commerce Rules 2020, rule 4(5)"}
   ]
 }

@@ -10,8 +10,8 @@ Everything in this kit comes from pages anyone can open. Read on **10 December 2
 | **D** | [snitch.co.in/policies/refund-policy](https://www.snitch.co.in/policies/refund-policy) | Old domain, still live. |
 | **E** | [snitch.co.in/policies/shipping-policy](https://www.snitch.co.in/policies/shipping-policy) | Old domain, still live. |
 | **F** | [snitch.co.in/pages/contact-us](https://www.snitch.co.in/pages/contact-us) | Old domain, still live. |
-| **H** | [snitch.com/terms-and-conditions](https://www.snitch.com/terms-and-conditions) (version 2, last updated 14 May 2026) | Current site. Lists snitch.com, snitchplus.com **and snitch.co.in** as official websites. Grievance timelines, SNITCH X eligibility, fraud warning. |
 | **G** | [SNITCH app on Google Play](https://play.google.com/store/apps/details?id=co.shopney.snitch), recent reviews | Used only to see which problems shoppers raise most. No individual review is quoted. |
+| **H** | [snitch.com/terms-and-conditions](https://www.snitch.com/terms-and-conditions) (version 2, last updated 14 May 2026) | Current site. Lists snitch.com, snitchplus.com **and snitch.co.in** as official websites. Grievance timelines, SNITCH X eligibility, fraud warning. |
 
 ## Rules from outside the brand
 | Rule | Source |
