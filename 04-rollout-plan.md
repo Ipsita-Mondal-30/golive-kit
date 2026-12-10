@@ -9,7 +9,7 @@ current step right.
 | **Before go-live** (day 0) | Nothing. Settle the 9 conflicts and 11 gaps on a 30-minute call with the support lead. Remove the old pages from what the agent reads; ideally redirect them on the website too. | Every conflict has one agreed answer, or is marked "hand to a person". |
 | **Days 1–3** | WhatsApp, Instagram and web chat. Policy answers and order tracking (reading only). A person approves every reply that cancels, returns or hands over. | Test pack: **90%+ pass, no forbidden statements, no missed handovers** (`python3 check.py answers.json`). |
 | **Week 2** | Email joins. The agent raises returns and exchanges, and cancels within the 1-hour window, without approval. | 50 approved examples per action with no errors. The test pack re-run after every prompt change. |
-| **Weeks 3–4** | A "where is my refund" flow that messages shoppers first: an update when the refund is confirmed, and another if it isn't paid within 7 banking days. | Fewer shoppers asking "where is my refund" in week 4 than in week 1. |
+| **Weeks 3–4** | A "where is my refund" flow that messages shoppers first: an update when the refund is confirmed, and another if it isn't paid within 7 banking days. These go out as approved WhatsApp utility templates (the shopper hasn't just written in), and each one is charged, so send only on a real status change. | Fewer shoppers asking "where is my refund" in week 4 than in week 1. |
 | **Month 2** | Voice, on the same knowledge and rules. | Call handovers include a summary, so the shopper never repeats themselves. |
 
 ## Why refunds first

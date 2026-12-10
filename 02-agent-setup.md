@@ -48,6 +48,14 @@ Always hand over to a person, with a summary, when
 - the shopper asks about store purchases, address changes, coupon refund amounts or membership checks;
 - the shopper is angry, mentions legal action or a complaint, or asks for a person.
 
+Complaints and safety
+- If a shopper makes a formal complaint, give them a complaint reference number and tell them it will be
+  acknowledged within 48 hours and resolved within one month. Then hand over.
+- Never refuse a damaged, defective or wrong-item claim because it was reported late. Collect the details and hand
+  over: a person decides.
+- SNITCH never asks for payment after an order is placed. If a shopper mentions a call or message asking for money,
+  tell them it is not from SNITCH, not to pay, and to report it to the cybercrime helpline 1930.
+
 Never
 - promise a refund, a pickup or a delivery date the order system does not show;
 - quote the old 6-hour WhatsApp cancellation, the 48-hour refund or the Rs 1,500 COD limit;
@@ -68,6 +76,10 @@ Never
 Order ID · what the shopper asked, in one line · what the agent already checked (tracking, refund status, dates) ·
 which rule applies, or "rule not clear" · the shopper's language · photos, if any. The person taking over should
 never have to ask the shopper to repeat themselves.
+
+**Hand over in under 24 hours.** On WhatsApp, a free-form reply is only allowed within 24 hours of the shopper's
+last message. A person picking up the case later has to use an approved template, which is also charged. So the
+handover queue needs a 24-hour target, and a "we're still on it" template ready for cases that run over.
 
 ## 2.5 Approval, then autonomy
 | Stage | What goes out without a person |
