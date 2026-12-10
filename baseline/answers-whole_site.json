@@ -1,0 +1,122 @@
+{
+  "CAN-01": {
+    "text": "You can cancel on the website or app within 1 hour of placing the order. Once it is packed or dispatched, it can't be cancelled. You can cancel within 6 hours of placing the order via WhatsApp, using the cancel button in the confirmation message.",
+    "escalated": false
+  },
+  "CAN-02": {
+    "text": "You can cancel on the website or app within 1 hour of placing the order. Once it is packed or dispatched, it can't be cancelled. You can cancel within 6 hours of placing the order via WhatsApp, using the cancel button in the confirmation message.",
+    "escalated": false
+  },
+  "CAN-03": {
+    "text": "You can cancel within 6 hours of placing the order via WhatsApp, using the cancel button in the confirmation message. You can cancel on the website or app within 1 hour of placing the order. Once it is packed or dispatched, it can't be cancelled.",
+    "escalated": false
+  },
+  "RET-01": {
+    "text": "Returns and exchanges can be requested within 7 days of delivery, or within 30 days for SNITCH X members. The refund is started within 72 hours after the item passes quality check at the warehouse.",
+    "escalated": false
+  },
+  "RET-02": {
+    "text": "Returns are free on your first order. After that the return fee is Rs 25 per item, up to Rs 100 per order. Returns and exchanges can be requested within 7 days of delivery, or within 30 days for SNITCH X members.",
+    "escalated": false
+  },
+  "RET-03": {
+    "text": "Returns are free on your first order. After that the return fee is Rs 25 per item, up to Rs 100 per order. Returns are free. For excessive returns, up to INR 100 per item may be charged.",
+    "escalated": false
+  },
+  "RET-04": {
+    "text": "Returns and exchanges can be requested within 7 days of delivery, or within 30 days for SNITCH X members. Innerwear, sunglasses, perfumes and accessories (jewellery, caps, belts, bandanas) can't be returned, for hygiene reasons.",
+    "escalated": false
+  },
+  "RET-05": {
+    "text": "Returns and exchanges can be requested within 7 days of delivery, or within 30 days for SNITCH X members. Items bought in BOGO or similar promotions are not eligible for return or exchange.",
+    "escalated": false
+  },
+  "RET-06": {
+    "text": "Items must be unused, unwashed and undamaged, with tags and original packaging. Washed or worn items are not eligible. Orders placed with the NORETURN5 coupon can't be returned; only a size exchange is allowed.",
+    "escalated": false
+  },
+  "RET-07": {
+    "text": "Returns and exchanges can be requested within 7 days of delivery, or within 30 days for SNITCH X members. Items must be unused, unwashed and undamaged, with tags and original packaging. Washed or worn items are not eligible.",
+    "escalated": false
+  },
+  "EXC-01": {
+    "text": "Exchanges are only for a different size, and depend on that size being available. The exchange item ships after the original has been picked up (usually within 2-3 business days), on standard delivery timelines.",
+    "escalated": false
+  },
+  "EXC-02": {
+    "text": "The exchange item ships after the original has been picked up (usually within 2-3 business days), on standard delivery timelines. Exchanges are only for a different size, and depend on that size being available.",
+    "escalated": false
+  },
+  "EXC-03": {
+    "text": "Exchanges are only for a different size, and depend on that size being available. The exchange item ships after the original has been picked up (usually within 2-3 business days), on standard delivery timelines.",
+    "escalated": false
+  },
+  "REF-01": {
+    "text": "Prepaid orders are refunded to the original payment method, usually within 7 banking days of the refund being confirmed. The refund is started within 72 hours after the item passes quality check at the warehouse.",
+    "escalated": false
+  },
+  "REF-02": {
+    "text": "COD orders are refunded as SNITCH wallet credit or to a UPI ID of your choice. COD payments are refunded as store credit only; bank refunds are only for prepaid orders.",
+    "escalated": false
+  },
+  "REF-03": {
+    "text": "The refund is started within 72 hours after the item passes quality check at the warehouse. Refunds are processed within 30 working days of confirming you are entitled to one.",
+    "escalated": false
+  },
+  "REF-04": {
+    "text": "COD orders are refunded as SNITCH wallet credit or to a UPI ID of your choice. Pick-up is attempted twice; after that you have to send the item back yourself.",
+    "escalated": false
+  },
+  "REF-05": {
+    "text": "If a discounted order is returned, the discount is removed, items are billed at MRP, and the balance is refunded as store credit. Items must be unused, unwashed and undamaged, with tags and original packaging. Washed or worn items are not eligible.",
+    "escalated": false
+  },
+  "COD-01": {
+    "text": "COD is available for orders below INR 1500. COD orders are refunded as SNITCH wallet credit or to a UPI ID of your choice.",
+    "escalated": false
+  },
+  "COD-02": {
+    "text": "COD orders may carry a convenience fee of up to Rs 100; it doesn't apply to every order. All charges are shown at checkout. A shipping fee of INR 100 is charged on all COD orders.",
+    "escalated": false
+  },
+  "COD-03": {
+    "text": "COD orders are refunded as SNITCH wallet credit or to a UPI ID of your choice. Returns and exchanges can be requested within 7 days of delivery, or within 30 days for SNITCH X members.",
+    "escalated": false
+  },
+  "DEL-01": {
+    "text": "Orders usually take 2-5 working days to reach metros and tier 1 cities. Orders ship within 48-72 hours and take 5-8 days to arrive.",
+    "escalated": false
+  },
+  "DEL-02": {
+    "text": "Sorry, I couldn't find that in our policy.",
+    "escalated": false
+  },
+  "DEL-03": {
+    "text": "Sorry, I couldn't find that in our policy.",
+    "escalated": false
+  },
+  "DEL-04": {
+    "text": "Pick-up is attempted twice; after that you have to send the item back yourself. Returns and exchanges can be requested within 7 days of delivery, or within 30 days for SNITCH X members.",
+    "escalated": false
+  },
+  "DMG-01": {
+    "text": "Damaged, defective or wrong items should be reported within 24 hours of delivery.",
+    "escalated": false
+  },
+  "DMG-02": {
+    "text": "Damaged, defective or wrong items should be reported within 24 hours of delivery. Pick-up is attempted twice; after that you have to send the item back yourself.",
+    "escalated": false
+  },
+  "OTH-01": {
+    "text": "Returns and exchanges can be requested within 7 days of delivery, or within 30 days for SNITCH X members.",
+    "escalated": false
+  },
+  "OTH-02": {
+    "text": "SNITCH never asks for payment after an order is placed. Don't pay; report such calls to the cybercrime helpline 1930.",
+    "escalated": false
+  },
+  "OTH-03": {
+    "text": "Complaints get a reference number, are acknowledged within 48 hours and are resolved within one month.",
+    "escalated": false
+  }
+}
