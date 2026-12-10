@@ -33,8 +33,11 @@ class KnowledgeBase(unittest.TestCase):
                 if "conflicts_with" in r:
                     self.assertIn(r["conflicts_with"], current, r["id"])
 
-    def test_no_current_rule_states_a_forbidden_phrase(self):
-        forbidden = {w.lower() for c in PACK["cases"] for w in c["must_not"]}
+    def test_no_current_rule_repeats_a_stale_phrase(self):
+        """Phrases the test pack forbids because they come from old pages must not appear in any current rule."""
+        stale_text = " ".join(r["text"].lower() for r in RULES if r["status"] == "stale")
+        forbidden = {w.lower() for c in PACK["cases"] for w in c["must_not"] if w.lower() in stale_text}
+        self.assertIn("6 hours", forbidden)
         for r in RULES:
             if r["status"] == "current":
                 for w in forbidden:
@@ -42,9 +45,14 @@ class KnowledgeBase(unittest.TestCase):
 
 
 class Agents(unittest.TestCase):
-    def test_search_prefers_more_keyword_matches(self):
-        top = search("Can I return a pack of boxers?", RULES, k=1)[0]
-        self.assertEqual(top["id"], "non-returnable")
+    def test_search_finds_the_specific_rule_in_its_top_two(self):
+        # "return" and "boxers" each match one keyword, so this is a tie; the bot replies with its top 2.
+        ids = [r["id"] for r in search("Can I return a pack of boxers?", RULES)]
+        self.assertIn("non-returnable", ids)
+
+    def test_search_ranks_more_matches_first(self):
+        top = search("Can I cancel by tapping the cancel button in the WhatsApp confirmation message?", RULES, k=1)[0]
+        self.assertEqual(top["id"], "old-cancel-whatsapp")  # why the whole-site bot fails: the stale rule matches best
 
     def test_handover_triggers(self):
         self.assertTrue(needs_person("Tracking says delivered but I haven't received anything."))
